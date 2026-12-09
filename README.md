@@ -2,6 +2,8 @@
 
 # 화성시 버스 수요·공급 미스매칭 대시보드 — 프론트엔드
 
+[![status](https://img.shields.io/endpoint?url=https%3A%2F%2Fstatus.2jang.dev%2Fapi%2Fbadge%3Fid%3Dhwaseong-web%26label%3Dstatus%26up%3DOnline%26down%3DOffline%26colorUp%3D10b981%26colorDown%3Ddf484a&style=for-the-badge&logo=cloudflare&logoColor=white&labelColor=065f46)](https://status.2jang.dev)
+
 > 26년 여름학기 AI화성챌린지 대학생 솔루션데이 · 과제 23번(교통분야)
 
 교통카드 실현수요와 거주인구 기반 잠재수요를 같은 1km 격자에서 대조해
